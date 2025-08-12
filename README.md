@@ -1,5 +1,16 @@
 ## Setup
 
+## Environment Variables Setup
+
+1. Copy the `.env.template` file to create your own `.env` file:
+   ```bash
+   cp .env.template .env
+   ```
+2.Open the .env file and fill in the required values:
+
+OLLAMA_URL=<your_local_or_remote_ollama_url>
+MODEL_NAME=<your_model_name>
+
 ```bash
 python3 -m venv venv
 ```
