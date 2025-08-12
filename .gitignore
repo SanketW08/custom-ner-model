@@ -1,0 +1,4 @@
+.env
+uploaded-data/*
+venv
+__pycache__
